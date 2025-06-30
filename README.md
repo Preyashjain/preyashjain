@@ -48,9 +48,9 @@
 
 ## 📫 Let's Connect!
 
-- 📧 Email: preyashjain2003@gmail.com  
-- 💼 [LinkedIn](https://www.linkedin.com/in/preyashjain)  
-- 🧑‍💻 [GitHub](https://github.com/Preyashjain)  
+- 📧 Email: preyashjain916@gmail.com
+- 💼 [LinkedIn](www.linkedin.com/in/preyash-jain-91baa8230)
+- 🧑‍💻 [GitHub](https://github.com/Preyashjain)
 
 ---
 
