@@ -1,62 +1,46 @@
-# 👋 Hi there, I'm Preyash Jain!  
-### 👨‍💻 A Passionate Computer Science Engineer | Flutter Developer | Tech Explorer
+# Preyash Jain
+
+M.Sc. Data Science · TU Dortmund · Dortmund, Germany
+
+AI & LLM Engineer focused on GenAI systems, RAG pipelines,
+and production ML deployment. Currently seeking a Werkstudent
+or internship role in AI Engineering / Data Science in Germany.
 
 ---
 
-## 🚀 About Me
+## What I build
 
-🎓 I'm a final-year Computer Science Engineering student with a strong interest in:
-- Mobile App Development (Flutter, React Native)
-- Software Engineering
-- Machine Learning & AI
-- Cloud & DevOps (learning phase)
+**GenAI & LLM Systems**
+Integrated and benchmarked 5 open-source LLMs (Llama 3,
+Mistral 7B, Phi-3, Gemma 2, TinyLlama) in a production
+webmail system. Evaluated with BLEU/ROUGE metrics. Mistral 7B
+won on ROUGE-L score and inference latency.
 
-💡 I love turning ideas into real working apps, and I'm always exploring better solutions to solve real-world problems using tech.
+**RAG Pipelines**
+End-to-end Retrieval-Augmented Generation: document ingestion,
+HuggingFace embeddings, Milvus vector indexing, IBM Granite
+generation. Near-zero hallucination on domain-specific Q&A.
 
----
-
-## 🛠️ Tech Stack
-
-- 🌐 **Languages:** Dart, Python, Java, C++
-- 📱 **Mobile:** Flutter, Firebase
-- 🌍 **Frontend:** HTML, CSS, JavaScript (Basic)
-- 🧠 **AI/ML:** Scikit-learn, Numpy, Pandas (Basics)
-- 🛠️ **Tools:** Git, GitHub, VS Code, Android Studio
+**NLP Systems**
+Conversational AI interview simulator with spaCy + HuggingFace
+Transformers. 85%+ intent classification accuracy. OpenAI API
+for dynamic question generation across 6 technical domains.
 
 ---
 
-## 📱 Projects
+## Stack
 
-- 🔹 **E-Commerce App using Flutter**  
-  _A full-featured mobile shopping app with login/signup, cart, and product display._  
-  [🔗 View Project](https://github.com/Preyashjain/e-commerce-app-using-flutter)
-
-- 🔹 **AI Interview System (Python)**  
-  _Built an AI-based system for conducting mock interviews with NLP._
-
-- 🔹 **Medicine Reminder & Chatbot App** (In Progress)  
-  _Helps users manage medicine reminders and chats with an AI doctor assistant._
+Python · LangChain · HuggingFace · RAG · Milvus · Docker
+Flask · FastAPI · PostgreSQL · IBM Cloud · GCP · Git
 
 ---
 
-## 🌱 I’m Currently Learning:
-- React Native
-- GATE & BITS HD Exam Prep (CS)
-- Backend with Node.js (planning)
+## Currently
 
----
+- M.Sc. Data Science @ TU Dortmund (Apr 2026–)
+- Werkstudent-eligible: 20 hrs/week from May 2026
+- German: A2, actively improving
+- Open to: AI Engineering, ML, Data Science roles in Germany
 
-## 📫 Let's Connect!
-
-- 📧 Email: preyashjain916@gmail.com
-- 💼 [LinkedIn](www.linkedin.com/in/preyash-jain-91baa8230)
-- 🧑‍💻 [GitHub](https://github.com/Preyashjain)
-
----
-
-## 🧠 Fun Fact
-> I can debug better with a cup of coffee ☕ and lo-fi music 🎧 in the background.
-
----
-
-_Thanks for visiting my profile! Feel free to check out my projects or connect! 🚀_
+📧 preyashjain916@gmail.com
+🔗 linkedin.com/in/preyash-jain-91baa8230
