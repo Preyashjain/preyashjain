@@ -1,46 +1,24 @@
 # Preyash Jain
 
-M.Sc. Data Science · TU Dortmund · Dortmund, Germany
-
-AI & LLM Engineer focused on GenAI systems, RAG pipelines,
-and production ML deployment. Currently seeking a Werkstudent
-or internship role in AI Engineering / Data Science in Germany.
-
----
-
-## What I build
-
-**GenAI & LLM Systems**
-Integrated and benchmarked 5 open-source LLMs (Llama 3,
-Mistral 7B, Phi-3, Gemma 2, TinyLlama) in a production
-webmail system. Evaluated with BLEU/ROUGE metrics. Mistral 7B
-won on ROUGE-L score and inference latency.
-
-**RAG Pipelines**
-End-to-end Retrieval-Augmented Generation: document ingestion,
-HuggingFace embeddings, Milvus vector indexing, IBM Granite
-generation. Near-zero hallucination on domain-specific Q&A.
-
-**NLP Systems**
-Conversational AI interview simulator with spaCy + HuggingFace
-Transformers. 85%+ intent classification accuracy. OpenAI API
-for dynamic question generation across 6 technical domains.
-
----
+M.Sc. Data Science student at TU Dortmund | Backend & ML Engineering
 
 ## Stack
+- **Languages:** Python, SQL, Java (basic)
+- **ML/AI:** Scikit-learn, HuggingFace Transformers, LangChain, spaCy, OpenCV, Open3D
+- **Backend:** Flask, FastAPI, PostgreSQL, REST APIs
+- **DevOps:** Docker, Docker Compose, Git, CI/CD
+- **Cloud/LLM:** IBM Cloud, IBM Granite, Milvus, RAG pipelines
 
-Python · LangChain · HuggingFace · RAG · Milvus · Docker
-Flask · FastAPI · PostgreSQL · IBM Cloud · GCP · Git
-
----
+## Projects
+- 🔬 **3D Point Cloud Generation** — OpenCV, Open3D, SIFT, RANSAC, 3.2M+ points
+- 🤖 **Research Data Pipeline & Service Backend** — Flask, PostgreSQL, LangChain, Docker
+- 📊 **Automated Data Processing Pipeline** — Scikit-learn, HuggingFace, spaCy, 85%+ accuracy
+- 🧪 **Automated Software Testing & Evaluation System** — Python, Java, Streamlit
+- 🌐 **Web-Based AI Application System** — Flask, FastAPI, PostgreSQL, GDPR-compliant
 
 ## Currently
+- Actively seeking Werkstudent / internship roles in Data Science & AI Engineering in Germany
+- Based in Dortmund 🇩🇪
 
-- M.Sc. Data Science @ TU Dortmund (Apr 2026–)
-- Werkstudent-eligible: 20 hrs/week from May 2026
-- German: A2, actively improving
-- Open to: AI Engineering, ML, Data Science roles in Germany
-
-📧 preyashjain916@gmail.com
-🔗 linkedin.com/in/preyash-jain-91baa8230
+📧 preyashjain916@gmail.com | 
+💼 [LinkedIn](https://www.linkedin.com/in/preyash-jain-91baa8230)
