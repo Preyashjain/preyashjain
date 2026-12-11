@@ -20,9 +20,9 @@ From December 2026 I'm a student assistant in the Medical Machine Learning group
 
 <img src="https://img.shields.io/badge/3rd%20place-F59E0B?style=flat-square" alt="3rd place" align="absmiddle"> **[CoolRoute Dortmund](https://github.com/Ammxarr/coolRoute)**: walking routes that trade a few minutes for shade, water and benches on hot days, built on Dortmund Open Data and OpenStreetMap. Team of three, 3rd place at DO-DATA-HACKATHON 2026.
 
-<img src="https://img.shields.io/badge/AI%20agent-8B5CF6?style=flat-square" alt="AI agent" align="absmiddle"> **[Data Research Agent](REPLACE_WITH_REPO_URL)**: a LangGraph agent that answers plain-English questions about structured data by routing between SQL and retrieval tools. Its evaluation suite measures tool choice, task success and latency, and caught a routing bug I then fixed.
+<img src="https://img.shields.io/badge/AI%20agent-8B5CF6?style=flat-square" alt="AI agent" align="absmiddle"> **[Data Research Agent](https://github.com/Preyashjain/Data-Research-Agent)**: a LangGraph agent that answers plain-English questions about structured data by routing each one to SQL, document retrieval or a calculator. My 12-case evaluation suite caught a routing bug that sent dataset questions to document search; fixing it raised tool-selection accuracy from 42% to 75%.
 
-<img src="https://img.shields.io/badge/Research-10B981?style=flat-square" alt="Research" align="absmiddle"> **Simulation-based inference for gravitational waves**: a BayesFlow pipeline that estimates six binary black-hole parameters from simulated signals (TU Dortmund course project).
+<img src="https://img.shields.io/badge/Research-10B981?style=flat-square" alt="Research" align="absmiddle"> **[Gravitational-wave parameter estimation](https://github.com/Preyashjain/gravitational-wave-parameter-estimation)**: a BayesFlow neural posterior estimator that infers six binary black-hole parameters from noisy simulated LIGO signals, with calibration checks (TU Dortmund group project).
 
 <img src="https://img.shields.io/badge/Computer%20vision-0EA5E9?style=flat-square" alt="Computer vision" align="absmiddle"> **[Point Cloud Generation](https://github.com/Preyashjain/Point-Cloud-Generation-)**: 3D reconstruction of industrial parts from video with Structure-from-Motion (SIFT, RANSAC, triangulation), evaluated against ground-truth scans.
 
@@ -35,7 +35,9 @@ From December 2026 I'm a student assistant in the Medical Machine Learning group
 - 📄 *AI-Based Interview System with Machine Learning*, IJRPR 6(5), May 2025 (co-author)
 - 📄 *A Research Based Project on Animal Species Detection*, IJRPR 5(2), Feb 2024 (co-author)
 - 📊 [Automated Data Processing Pipeline](https://github.com/Preyashjain/Automated-Data-Processing-Pipeline): spaCy and HuggingFace features with a scikit-learn classifier for six document domains
-- 🔎 RAG pipeline with IBM Granite, LangChain and Milvus (IBM SkillsBuild internship)
+- 🛰️ [secstream-bench](https://github.com/Preyashjain/Secstream-Bench): a streaming intrusion-detection pipeline (Redpanda, parallel detector workers) built to measure what security costs in throughput and latency (in progress)
+- 🐛 [Fuzzer](https://github.com/Preyashjain/Fuzzer): a small mutation fuzzer with an independent checker that only counts crashes it can reproduce
+- 🔎 [RAG with IBM Granite](https://github.com/Preyashjain/RAG): IBM cookbook RAG recipes (LangChain, Milvus) run and adapted during my IBM SkillsBuild internship
 
 </details>
 
