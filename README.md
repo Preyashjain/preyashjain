@@ -48,7 +48,7 @@ From December 2026 I'm a student assistant in the Medical Machine Learning group
 </p>
 
 **AI and data:** LangGraph · LangChain · HuggingFace Transformers · RAG · Milvus · spaCy · BayesFlow · Open3D
-**Learning now:** AWS (S3, Lambda, Glue, Athena) · AWS CDK
+**Learning now:** AWS (S3, Lambda, Glue, Athena) · AWS CDK.
 
 ### 📊 Activity
 
